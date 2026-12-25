@@ -1,0 +1,299 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Aman Traders Palsana</title>
+<meta name="claude:search" content="Website for Aman Traders, a shop in Palsana, Rajasthan selling plywood, Nerolac paints, Fevicol, Fevikwik and hardware. Visitors try wall colours, estimate paint and plywood, build a haveli, fill a cart and ask the price on WhatsApp or email.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Mukta:wght@400;600;700&display=swap">
+<style>
+/* Layout: painted hero with stacking ply, marquee, counter shelves, colour room, estimator, order slip, contact */
+:root{--bg:#f3f6fb;--card:#fff;--fg:#17193b;--mute:#555a7d;--line:#d9deee;--pink:#d6226a;--sun:#ffb000;--teal:#007f79;--ply:#d9a866;--ply2:#a8743d;--ink:#17193b;--onink:#fff;
+--disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'Mukta',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101128;--card:#1a1c3d;--fg:#eef0ff;--mute:#aeb3da;--line:#30335e;--pink:#ff5c9c;--teal:#35c9bd;--ink:#08091a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101128;--card:#1a1c3d;--fg:#eef0ff;--mute:#aeb3da;--line:#30335e;--pink:#ff5c9c;--teal:#35c9bd;--ink:#08091a;color-scheme:dark}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 var(--body);overflow-x:hidden}
+*{box-sizing:border-box}
+.wrap{max-width:1040px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--disp);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:6px}
+section{padding-block:56px}
+p{margin:.4em 0}.sub{color:var(--mute);max-width:60ch}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding-block:14px}
+.logo{font:800 1.4rem var(--disp);display:flex;gap:10px;align-items:center}
+.gear{width:34px;height:34px;animation:spin 8s linear infinite;color:var(--pink)}
+nav div:last-child{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600}nav a:hover{color:var(--pink)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding-block:28px 48px}
+.hero>*{min-width:0}
+h1{font-size:clamp(3.2rem,11vw,6.4rem);font-weight:800;letter-spacing:-.03em}
+h1 span{display:block;width:max-content;max-width:100%}
+.paint{position:relative;color:#fff;padding:0 14px;margin-top:6px;isolation:isolate}
+.paint::before{content:"";position:absolute;inset:4px 0 0;background:var(--pink);z-index:-1;border-radius:6px 22px 8px 18px;transform-origin:left;animation:roll 1.2s .3s cubic-bezier(.7,0,.2,1) backwards}
+.hindi{font-size:1.5rem;font-weight:700;color:var(--teal)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{font:700 1rem var(--body);border:2px solid var(--fg);background:transparent;color:var(--fg);padding:9px 18px;border-radius:40px;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--fg)}
+.btn:active{transform:none;box-shadow:none}
+.btn.hot{background:var(--sun);color:#17193b;border-color:var(--sun)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.art{width:100%;height:auto}
+.sheet{animation:drop .8s cubic-bezier(.2,1.5,.4,1) backwards}
+.bob{animation:bob 3s ease-in-out infinite}
+.turn{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}
+.drip{animation:drip 2.2s ease-in infinite}
+.tape{background:var(--sun);color:#17193b;transform:rotate(-1.5deg) scale(1.02);overflow:hidden;white-space:nowrap;font:800 1.3rem var(--disp);padding-block:10px}
+.tape div{display:inline-block;animation:slide 22s linear infinite}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;gap:6px;min-width:0}
+.item:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 30px #0003}
+.item svg{width:64px;height:64px;color:var(--c);transition:transform .5s}
+.item:hover svg{transform:rotate(-12deg) scale(1.18)}
+.item h3{font-size:1.5rem}.item p{color:var(--mute);flex:1}
+.item .btn{align-self:start}
+.duo{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;margin-top:24px}
+.duo>*{min-width:0}
+.room{width:100%;height:auto;border-radius:18px;display:block}
+#wall,#wall2{transition:fill .7s}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-block:14px}
+.chip{aspect-ratio:1;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line);cursor:pointer;transition:transform .25s}
+.chip:hover{transform:scale(1.15) rotate(12deg)}
+.chip[aria-pressed="true"]{box-shadow:0 0 0 4px var(--fg)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
+label{display:block;font-weight:600;margin-top:10px}
+input,select{width:100%;font:1rem var(--body);padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.out{font:800 2.4rem var(--disp);color:var(--teal);margin-block:10px 0;font-variant-numeric:tabular-nums}
+ul{list-style:none;padding:0;margin:12px 0}
+li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:8px 0;overflow-wrap:anywhere}
+li button{border:0;background:none;color:var(--pink);font:700 .95rem var(--body);cursor:pointer}
+.contact{background:var(--ink);color:var(--onink);padding-bottom:40px}
+.contact .big{font:800 clamp(1.5rem,6vw,2.6rem) var(--disp);overflow-wrap:anywhere;user-select:all}
+.contact .mail{font-size:clamp(1rem,4.4vw,1.8rem)}
+.contact .btn{color:#fff;border-color:#fff}.contact .btn:hover{box-shadow:4px 4px 0 #fff}
+.contact .btn.hot{color:#17193b;border-color:var(--sun)}
+.reveal{animation:none}.reveal.in{animation:rise .7s ease backwards}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--teal);color:#fff;padding:10px 20px;border-radius:30px;font-weight:700;z-index:9;max-width:90%;text-align:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes roll{from{transform:scaleX(0)}}
+@keyframes drop{from{transform:translateY(-260px);opacity:0}}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@keyframes drip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(46px);opacity:0}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(45px)}}
+@media (max-width:760px){.hero,.duo{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.toran{display:flex;height:34px;overflow:hidden}
+.toran i{flex:0 0 28px;height:30px;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:sway 2s ease-in-out infinite alternate}
+.price{font-weight:700;color:var(--pink)!important;flex:0!important}
+.part{opacity:0;transform:translateY(-70px);transition:opacity .5s,transform .7s cubic-bezier(.2,1.5,.4,1)}
+.part.on{opacity:1;transform:none}
+.flag{animation:wave 1s ease-in-out infinite alternate;transform-origin:302px 30px}
+.lights{animation:blink 1s steps(2) infinite}
+#steps{display:grid;gap:10px}#steps .btn{text-align:left}#steps .btn:disabled{opacity:.4;cursor:default;transform:none;box-shadow:none}
+#fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:66px;height:66px;border-radius:50%;border:0;background:var(--sun);color:#17193b;cursor:pointer;z-index:5;box-shadow:0 8px 22px #0005}
+#fab svg{width:38px}#fab b{position:absolute;top:-4px;right:-4px;min-width:26px;border-radius:20px;background:var(--pink);color:#fff;font-size:.9rem}
+#fab.hit{animation:shake .5s}
+#veil{position:fixed;inset:0;background:#0008;z-index:6}
+#cart{position:fixed;top:0;bottom:0;right:0;width:min(420px,100%);overflow-y:auto;background:var(--card);z-index:7;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));animation:in .35s ease}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between}.row input{flex:1;min-width:0}
+.note{border:2px dashed var(--pink);border-radius:12px;padding:10px 14px}
+li span:first-child{flex:1}.qty{display:flex;gap:6px;align-items:center}
+.qty button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);color:var(--fg)}
+@keyframes sway{to{transform:skewX(10deg)}}
+@keyframes wave{to{transform:skewY(10deg) scaleX(.85)}}
+@keyframes blink{50%{stroke:#ff5c9c}}
+@keyframes shake{25%{transform:rotate(-18deg) scale(1.2)}60%{transform:rotate(14deg) scale(1.1)}}
+@keyframes in{from{transform:translateX(100%)}}
+</style>
+
+<div class="toran" aria-hidden="true" id="toran"></div>
+<header class="wrap">
+<nav>
+ <div class="logo"><svg class="gear" viewBox="-20 -20 40 40" aria-hidden="true"><g fill="currentColor"><circle r="12"/><g id="t"><rect x="-3" y="-19" width="6" height="38"/><rect x="-19" y="-3" width="38" height="6"/><rect x="-3" y="-19" width="6" height="38" transform="rotate(45)"/><rect x="-3" y="-19" width="6" height="38" transform="rotate(-45)"/></g></g><circle r="5" fill="#ffb000"/></svg>Aman Traders</div>
+ <div><a href="#shop">Products</a><a href="#colour">Colours</a><a href="#estimate">Estimate</a><a href="#cart" data-open>Cart</a><a href="#contact">Contact</a></div>
+</nav>
+<div class="hero">
+ <div>
+  <div class="hindi" lang="hi">अमन ट्रेडर्स · पलसाना</div>
+  <h1><span>Aman</span><span class="paint">Traders</span></h1>
+  <p class="sub">Plywood, Nerolac paints, Fevicol, Fevikwik and hardware in Palsana, Rajasthan. Everything to build it, stick it and paint it.</p>
+  <div class="btns"><button class="btn hot" data-open>Open your cart</button><a class="btn" href="#contact">Call the shop</a></div>
+ </div>
+ <svg class="art" viewBox="0 0 400 340" role="img" aria-label="Animated plywood stack, paint bucket, glue bottle and gear">
+  <g class="turn"><circle cx="330" cy="70" r="34" fill="none" stroke="#007f79" stroke-width="18" stroke-dasharray="13 13.7"/><circle cx="330" cy="70" r="24" fill="#007f79"/><circle cx="330" cy="70" r="9" fill="#ffb000"/></g>
+  <g class="bob"><path d="M70 90 q50 -55 100 0" fill="none" stroke="#8b90b5" stroke-width="6"/><path d="M62 90h116l-12 100H74z" fill="#d6226a"/><ellipse cx="120" cy="90" rx="58" ry="12" fill="#ffb000"/><path d="M75 92q4 40 14 16t16 6q8 22 16-10z" fill="#ffb000"/><rect x="84" y="130" width="72" height="30" rx="6" fill="#fff"/><text x="120" y="151" text-anchor="middle" font-size="18" font-weight="700" fill="#17193b">PAINT</text></g>
+  <g class="bob" style="animation-delay:-1.4s"><path d="M258 118h22l6 26h-34z" fill="#ffb000"/><rect x="236" y="142" width="66" height="78" rx="14" fill="#fff" stroke="#8b90b5" stroke-width="3"/><rect x="236" y="166" width="66" height="30" fill="#007f79"/><text x="269" y="187" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">GLUE</text></g>
+  <circle class="drip" cx="269" cy="112" r="6" fill="#fff" stroke="#8b90b5"/>
+  <g stroke="#6d4520" stroke-width="2">
+   <g class="sheet" style="animation-delay:.2s"><path d="M30 280h320l26-20H56z" fill="#e8bd7e"/><path d="M30 280h320v18H30z" fill="#a8743d"/><path d="M30 286h320M30 292h320"/></g>
+   <g class="sheet" style="animation-delay:.5s"><path d="M42 256h300l26-20H68z" fill="#d9a866"/><path d="M42 256h300v18H42z" fill="#8f5f30"/><path d="M42 262h300M42 268h300"/></g>
+   <g class="sheet" style="animation-delay:.8s"><path d="M36 232h300l26-20H62z" fill="#efc98d"/><path d="M36 232h300v18H36z" fill="#b07c43"/><path d="M36 238h300M36 244h300"/></g>
+  </g>
+ </svg>
+</div>
+</header>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<main>
+
+<section id="shop" class="wrap">
+ <h2>On our shelves</h2>
+ <p class="sub">Add what you need to your cart. For prices, please contact the owner.</p>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section id="build" class="wrap">
+ <h2>Build your haveli</h2>
+ <p class="sub">Tap each material and watch the house come together.</p>
+ <div class="duo">
+  <svg class="room sky" viewBox="0 0 600 380" role="img" aria-label="A haveli that builds up step by step">
+   <rect width="600" height="380" fill="#26285c"/><circle class="bob" cx="510" cy="70" r="30" fill="#ffd45c"/>
+   <path d="M0 330q150-45 300-5t300-10v65H0z" fill="#c98f4e"/>
+   <path d="M150 330V140h300v190M130 140h340M250 140q50-90 100 0" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 8"/>
+   <g class="part" id="p0"><path d="M150 140h300v190H150z" fill="#e8bd7e"/><path d="M150 190h300M150 240h300M150 290h300" stroke="#a8743d" stroke-width="3"/></g>
+   <g class="part" id="p1"><path d="M150 140h300v190H150z" fill="#e8838f"/><path d="M250 140q50-90 100 0z" fill="#d6226a"/><path d="M130 130h340v16H130z" fill="#fff"/></g>
+   <g class="part" id="p2"><path d="M265 330v-80q35-50 70 0v80z" fill="#8f5f30" stroke="#fff" stroke-width="6"/><path d="M180 235v-35q28-40 55 0v35zM365 235v-35q28-40 55 0v35z" fill="#007f79" stroke="#fff" stroke-width="6"/></g>
+   <g class="part" id="p3"><circle cx="290" cy="285" r="5" fill="#ffd45c"/><circle cx="310" cy="285" r="5" fill="#ffd45c"/><path d="M300 52V20" stroke="#fff" stroke-width="4"/><path class="flag" d="M302 20l45 10-45 14z" fill="#ffb000"/><path d="M130 150q42 30 85 0q42 30 85 0q42 30 85 0q42 30 85 0" fill="none" stroke="#ffd45c" stroke-width="5" stroke-dasharray="1 14" stroke-linecap="round" class="lights"/></g>
+  </svg>
+  <div class="panel"><div id="steps"></div><p id="story" role="status">Start with the plywood.</p><button class="btn" id="reset">Build again</button></div>
+ </div>
+</section>
+
+<section id="colour" class="wrap">
+ <h2>Try a wall colour</h2>
+ <p class="sub">Tap a colour and watch the room change. These are screen previews, so choose the final shade from the Nerolac shade card at the shop.</p>
+ <div class="duo">
+  <svg class="room" viewBox="0 0 600 380" role="img" aria-label="Room preview">
+   <rect id="wall" width="600" height="290" fill="#e8838f"/><path id="wall2" d="M430 0h170v290H430z" fill="#e8838f"/><path d="M430 0h170v290H430z" fill="#000" opacity=".12"/>
+   <path d="M0 290h600v90H0z" fill="#a8743d"/><path d="M0 320h600M0 350h600M120 290v30M330 320v30M200 350v30M480 290v30" stroke="#6d4520" stroke-width="2"/>
+   <path d="M70 180V90a60 60 0 01120 0v90z" fill="#bfe3f5" stroke="#fff" stroke-width="10"/><path d="M130 34v146M70 110h120" stroke="#fff" stroke-width="6"/>
+   <rect x="230" y="190" width="200" height="70" rx="22" fill="#2d3166"/><rect x="215" y="230" width="230" height="55" rx="16" fill="#3b4085"/><path d="M235 285v18M425 285v18" stroke="#17193b" stroke-width="8"/>
+   <rect x="290" y="70" width="80" height="60" fill="#fff" stroke="#ffb000" stroke-width="7"/><path d="M296 122l24-28 16 18 10-10 18 20z" fill="#007f79"/>
+   <path d="M505 290l-10-60h50l-10 60z" fill="#fff"/><g class="bob"><path d="M520 230q-50-30-30-80q35 25 30 80q0-70 35-95q20 55-35 95" fill="#1e8e5a"/></g>
+  </svg>
+  <div class="panel">
+   <h3>Pick a colour</h3>
+   <div class="chips" id="chips"></div>
+   <p><b id="shade">Gulabi pink</b></p>
+   <button class="btn" id="addShade">Add this colour to cart</button>
+  </div>
+ </div>
+</section>
+
+<section id="estimate" class="wrap">
+ <h2>How much do you need?</h2>
+ <p class="sub">A quick estimate before you visit. The shop can confirm the exact quantity.</p>
+ <div class="duo" style="grid-template-columns:1fr 1fr">
+  <div class="panel"><h3>Paint</h3>
+   <label for="area">Wall area (sq ft)</label><input id="area" type="number" min="0" value="400">
+   <label for="cov">Sq ft covered by 1 litre, two coats</label><input id="cov" type="number" min="1" value="70">
+   <div class="out" id="litres"></div><p class="sub">Coverage changes with the paint and wall. Check the tin.</p>
+   <button class="btn" id="addPaint">Add to cart</button></div>
+  <div class="panel"><h3>Plywood</h3>
+   <label for="parea">Area to cover (sq ft)</label><input id="parea" type="number" min="0" value="150">
+   <label for="size">Sheet size</label><select id="size"><option value="32">8 × 4 ft</option><option value="28">7 × 4 ft</option><option value="24">8 × 3 ft</option><option value="18">6 × 3 ft</option></select>
+   <div class="out" id="sheets"></div><p class="sub">Includes 10% extra for cutting waste.</p>
+   <button class="btn" id="addPly">Add to cart</button></div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <h2>Visit or call us</h2>
+  <p>Aman Traders, Palsana, Rajasthan</p>
+  <p>Mobile and WhatsApp</p><div class="big">+91 94383 34551</div>
+  <div class="btns"><a class="btn hot" href="tel:+919438334551">Call now</a><a class="btn" href="https://wa.me/919438334551" target="_blank" rel="noopener">WhatsApp chat</a><button class="btn" data-copy="+919438334551">Copy number</button></div>
+  <p style="margin-top:28px">Email</p><div class="big mail">manojkumarjangir4551@gmail.com</div>
+  <div class="btns"><button class="btn" data-copy="manojkumarjangir4551@gmail.com">Copy email</button><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Aman+Traders+Palsana+Rajasthan" target="_blank" rel="noopener">Find on map</a></div>
+ </div>
+</section>
+</main>
+<button id="fab" data-open aria-label="Open cart"><svg viewBox="0 0 64 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h9l5 22h34l7-16H16"/><circle cx="23" cy="39" r="6"/><circle cx="47" cy="39" r="6"/></svg><b id="count">0</b></button>
+<div id="veil" hidden></div>
+<aside id="cart" role="dialog" aria-label="Your cart" hidden>
+ <div class="row"><h2>Your cart</h2><button class="btn" id="close">Close</button></div>
+ <p class="note">Prices are not shown online. Please <a href="#contact" data-close><b>contact the owner</b></a>: +91 94383 34551</p>
+ <ul id="list"></ul>
+ <form id="own" class="row"><input id="custom" aria-label="Other item" placeholder="Other item, e.g. 2 kg nails"><button class="btn">Add</button></form>
+ <label for="who">Your name</label><input id="who" placeholder="Name">
+ <div class="btns"><a class="btn hot" id="wa" target="_blank" rel="noopener">Ask price on WhatsApp</a><a class="btn" id="em" target="_blank" rel="noopener">Email</a><button class="btn" id="copy">Copy</button></div>
+</aside>
+<div id="toast" role="status" hidden></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const I={
+ply:'<path d="M8 22l24-12 24 12-24 12z"/><path d="M8 32l24 12 24-12M8 42l24 12 24-12"/>',
+paint:'<path d="M14 12h32v14H14zM46 19h8v16H32v8"/><path d="M27 43h10v14H27z"/>',
+glue:'<path d="M26 6h12l3 14H23zM20 20h24v38H20zM20 32h24M20 46h24"/>',
+drop:'<path d="M32 6c14 18 18 26 18 34a18 18 0 01-36 0c0-8 4-16 18-34zM36 28l-9 14h10l-9 12"/>',
+tool:'<path d="M10 14h30l8 8-6 6-8-8H24v-2H10zM28 20l8 0v38h-8z"/>',
+more:'<circle cx="32" cy="32" r="8"/><path d="M32 6v12M32 46v12M6 32h12M46 32h12M14 14l8 8M42 42l8 8M50 14l-8 8M22 42l-8 8"/>'};
+const P=[
+['ply','Plywood','Sheets for furniture, doors, kitchens and shop fittings.','#a8743d'],
+['paint','Nerolac paints','Wall paints, primer and colours for inside and outside.','#d6226a'],
+['glue','Fevicol','Wood adhesive for carpentry and laminate work.','#007f79'],
+['drop','Fevikwik','Instant glue for quick small repairs.','#e08a00'],
+['tool','Hardware','Hinges, handles, locks, screws, nails and fittings.','#5b62d6'],
+['more','And more','Putty, brushes, rollers and other building needs. Ask us.','#c0392b']];
+$('grid').innerHTML=P.map(p=>`<article class="item reveal" style="--c:${p[3]}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${I[p[0]]}</svg><h3>${p[1]}</h3><p>${p[2]}</p><p class="price">Price: contact the owner</p><button class="btn" data-add="${p[1]}">Add to cart</button></article>`).join('');
+$('tape').textContent='PLYWOOD ✦ NEROLAC PAINTS ✦ FEVICOL ✦ FEVIKWIK ✦ HARDWARE ✦ '.repeat(8);
+
+let list=[],timer;
+try{const v=JSON.parse(localStorage.getItem('aman-cart'));if(Array.isArray(v))list=v.filter(x=>x&&typeof x.n==='string'&&x.q>0)}catch(e){}
+const message=()=>`Namaste, please tell me the price of:\n${list.map((x,i)=>`${i+1}. ${x.n} × ${x.q}`).join('\n')||'(please call me)'}\n${$('who').value?'Name: '+$('who').value:''}`;
+function links(){const m=encodeURIComponent(message());$('wa').href='https://wa.me/919438334551?text='+m;$('em').href='https://mail.google.com/mail/?view=cm&fs=1&to=manojkumarjangir4551@gmail.com&su=Price%20enquiry&body='+m}
+function draw(){const u=$('list');u.textContent='';
+ if(!list.length)u.innerHTML='<li>Your cart is empty. Add items from our shelves.</li>';
+ list.forEach((x,i)=>{const li=document.createElement('li'),n=document.createElement('span'),c=document.createElement('span');n.textContent=x.n;c.className='qty';
+  const mk=(t,label,f)=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-label',label+' '+x.n);b.onclick=()=>{f();draw()};return b};
+  const q=document.createElement('b');q.textContent=x.q;
+  c.append(mk('−','Less',()=>{if(--x.q<1)list.splice(i,1)}),q,mk('+','More',()=>x.q++),mk('✕','Remove',()=>list.splice(i,1)));li.append(n,c);u.append(li)});
+ $('count').textContent=list.reduce((a,x)=>a+x.q,0);
+ try{localStorage.setItem('aman-cart',JSON.stringify(list))}catch(e){}links()}
+function toast(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(timer);timer=setTimeout(()=>e.hidden=true,2000)}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fly(from){const f=$('fab'),bump=()=>{f.classList.remove('hit');void f.offsetWidth;f.classList.add('hit')};
+ if(!from||still||!from.animate)return bump();
+ const a=from.getBoundingClientRect(),b=f.getBoundingClientRect(),d=document.createElement('div');
+ d.style.cssText=`position:fixed;z-index:8;width:26px;height:26px;border-radius:7px;background:#d6226a;border:3px solid #ffb000;left:${a.left+a.width/2}px;top:${a.top}px`;document.body.append(d);
+ const x=b.left-a.left-a.width/2+20,y=b.top-a.top+20;
+ d.animate([{transform:'none'},{transform:`translate(${x/2}px,${y/2-140}px) rotate(200deg) scale(1.3)`},{transform:`translate(${x}px,${y}px) rotate(400deg) scale(.4)`}],{duration:750,easing:'ease-in-out'}).onfinish=()=>{d.remove();bump()}}
+function add(n,from){const x=list.find(y=>y.n===n);x?x.q++:list.push({n,q:1});draw();toast('Added to cart: '+n);fly(from)}
+function cart(open){$('cart').hidden=$('veil').hidden=!open;$('fab').hidden=open;if(open)$('close').focus()}
+function copy(t){const fail=()=>toast('Could not copy. Please select the text by hand.');try{navigator.clipboard.writeText(t).then(()=>toast('Copied'),fail)}catch(e){fail()}}
+document.addEventListener('click',e=>{const t=s=>e.target.closest(s),a=t('[data-add]'),c=t('[data-copy]');if(a)add(a.dataset.add,a);if(c)copy(c.dataset.copy);if(t('[data-open]')){e.preventDefault();cart(true)}if(t('[data-close]'))cart(false)});
+$('close').onclick=$('veil').onclick=()=>cart(false);
+addEventListener('keydown',e=>{if(e.key==='Escape')cart(false)});
+$('own').onsubmit=e=>{e.preventDefault();const v=$('custom').value.trim();if(v){add(v);$('custom').value=''}};
+$('who').oninput=links;$('copy').onclick=()=>copy(message());
+
+$('toran').innerHTML=Array.from({length:100},(_,i)=>`<i style="background:${['#d6226a','#ffb000','#007f79','#5b62d6'][i%4]};animation-delay:-${(i%7)*.3}s"></i>`).join('');
+const H=[['Fix the plywood','The frame is up.'],['Paint with Nerolac','Pink walls, just like Jaipur.'],['Stick with Fevicol','Doors and windows are in place.'],['Fit the hardware','Your haveli is ready. Padharo sa!']];
+let step=0;
+function house(){H.forEach((h,i)=>{$('p'+i).classList.toggle('on',i<step);$('steps').children[i].disabled=i!==step});$('story').textContent=step?H[step-1][1]:'Start with the plywood.'}
+H.forEach((h,i)=>{const b=document.createElement('button');b.className='btn';b.textContent=(i+1)+'. '+h[0];b.onclick=()=>{step++;house()};$('steps').append(b)});
+$('reset').onclick=()=>{step=0;house()};house();
+
+const C=[['Gulabi pink','#e8838f'],['Haldi yellow','#f4c542'],['Jodhpur blue','#5b8fd1'],['Neem green','#7fae7a'],['Sand beige','#dcc29a'],['Sunset orange','#ee8a52'],['Lavender','#a99bd0'],['Chalk white','#f1efe8']];
+let shade=C[0][0];
+C.forEach(([n,h],i)=>{const b=document.createElement('button');b.className='chip';b.style.background=h;b.setAttribute('aria-label',n);b.setAttribute('aria-pressed',!i);
+ b.onclick=()=>{shade=n;$('shade').textContent=n;$('wall').setAttribute('fill',h);$('wall2').setAttribute('fill',h);document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))};$('chips').append(b)});
+$('addShade').onclick=()=>add('Nerolac paint, colour like '+shade,$('addShade'));
+let L=0,S=0;
+function calc(){L=Math.ceil(Math.max(0,+$('area').value)/Math.max(1,+$('cov').value));S=Math.ceil(Math.max(0,+$('parea').value)*1.1/+$('size').value);$('litres').textContent=L+(L===1?' litre':' litres');$('sheets').textContent=S+(S===1?' sheet':' sheets')}
+['area','cov','parea','size'].forEach(i=>$(i).oninput=calc);
+$('addPaint').onclick=()=>add(`Paint: about ${L} L`,$('addPaint'));
+$('addPly').onclick=()=>add(`Plywood: ${S} sheets (${$('size').selectedOptions[0].text})`,$('addPly'));
+calc();draw();
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.reveal,h2,.panel').forEach(el=>{el.classList.add('reveal');o.observe(el)})}
+</script>
+</html>
+
+</body></html>
